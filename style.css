@@ -1,0 +1,84 @@
+/* ---------- Base page styling ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f7f7f7;
+  font-family: "Courier New", Courier, monospace;
+  color: #333;
+  padding: 16px;
+}
+
+.game-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 640px;
+}
+
+.game-title {
+  margin: 0 0 12px;
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+}
+
+/* ---------- Game board (SVG) ---------- */
+#gameSvg {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  background: #ffffff;
+  border: 2px solid #333;
+  touch-action: none; /* stop the page from scrolling when tapping the board */
+}
+
+/* ---------- Instructions ---------- */
+.instructions {
+  margin: 10px 0 0;
+  font-size: 0.85rem;
+  text-align: center;
+  color: #555;
+}
+
+/* ---------- Touch controls (mobile) ---------- */
+.touch-controls {
+  display: none;
+  width: 100%;
+  max-width: 600px;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.touch-button {
+  flex: 1;
+  padding: 14px 0;
+  font-size: 1rem;
+  font-family: inherit;
+  border: 2px solid #333;
+  border-radius: 6px;
+  background: #eee;
+  color: #333;
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.touch-button:active {
+  background: #ccc;
+}
+
+/* Show touch controls on small screens and touch devices */
+@media (max-width: 768px), (pointer: coarse) {
+  .touch-controls {
+    display: flex;
+  }
+}

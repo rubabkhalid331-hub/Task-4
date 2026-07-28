@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "npx prettier --write . 2>$null || true",
+            "timeout": 60,
+            "statusMessage": "Running prettier..."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>Dino Runner</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-wrapper">
+      <h1 class="game-title">Dino Runner</h1>
+
+      <svg
+        id="gameSvg"
+        width="600"
+        height="200"
+        viewBox="0 0 600 200"
+        xmlns="http://www.w3.org/2000/svg"
+        role="img"
+        aria-label="Dino Runner game"
+      ></svg>
+
+      <p class="instructions">
+        Press <strong>Space</strong> or <strong>&uarr;</strong> to jump,
+        <strong>&darr;</strong> to duck, <strong>P</strong> to pause.
+      </p>
+
+      <!-- Touch controls: hidden on desktop, shown on small / touch screens -->
+      <div class="touch-controls">
+        <button id="duckButton" class="touch-button" type="button">
+          &darr; Duck
+        </button>
+        <button id="jumpButton" class="touch-button" type="button">
+          &uarr; Jump
+        </button>
+      </div>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
